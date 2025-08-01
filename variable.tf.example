@@ -1,0 +1,23 @@
+variable "access_key" {
+  default = ""
+}
+
+variable "secret_key" {
+  default = ""
+}
+
+variable "region" {
+  default = "ap-south-1"
+}
+
+variable "primary_bucket_name" {
+  default = "my-tf-bucket-primary"
+}
+
+variable "secondary_bucket_name" {
+  default = "my-tf-bucket-secondary"
+}
+
+variable "environment" {
+  default = "dev"
+}
